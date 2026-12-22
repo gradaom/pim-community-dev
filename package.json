@@ -46,7 +46,7 @@
     "url": "https://github.com/akeneo/pim-community-dev/issues"
   },
   "devDependencies": {
-    "@babel/core": "^7.3.4",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.3.4",
     "@babel/preset-react": "^7.10.4",
     "@testing-library/cypress": "^7.0.4",
